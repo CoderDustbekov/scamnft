@@ -1,0 +1,2 @@
+# scamnft
+Nft bot
